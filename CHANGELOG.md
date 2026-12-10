@@ -1,6 +1,10 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.1.0
+
+
+
 ## 4.0.0
 
   - Miguel Negrón
