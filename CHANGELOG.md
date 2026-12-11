@@ -1,6 +1,14 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.0
+
+  - Miguel Negrón
+    - [d148f1e] Merge pull request #63 from redBorder/improvement/#27550_add_redborder_logo_to_motd
+  - manegron
+    - [d148f1e] Merge pull request #63 from redBorder/improvement/#27550_add_redborder_logo_to_motd
+    - [946a68f] Add redborder logo and docs link to motd
+
 ## 4.1.0
 
 
