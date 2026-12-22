@@ -222,7 +222,7 @@ snmp_config 'Configure snmp' do
   if ips_services['snmp']
     action :add
   else
-    actopm :remove
+    action :remove
   end
 end
 
