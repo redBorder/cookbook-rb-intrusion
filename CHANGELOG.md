@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.2
+
+  - Miguel Negrón
+    - [b8d6a01] Merge pull request #66 from redBorder/bugfix/rpm_release
+  - manegron
+    - [b8d6a01] Use the same RPM release as the other cookbooks
+
 ## 4.2.1
 
   - Miguel Negrón
