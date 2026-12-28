@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.1
+
+  - Miguel Negrón
+    - [2a3636a] Merge pull request #65 from redBorder/feature/sbom
+  - manegron
+    - [2a3636a] Generate the SBOM and the vulnerability report of each release
+
 ## 4.2.0
 
   - Miguel Negrón
