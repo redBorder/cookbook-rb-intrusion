@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.3
+
+  - Miguel Negrón
+    - [946f624] Merge pull request #67 from redBorder/bugfix/#27944_hub_hosts_entry
+  - manegron
+    - [12316a7] Resolve redborder-hub on the intrusion sensor
+
 ## 4.2.2
 
   - Miguel Negrón
