@@ -97,6 +97,9 @@ module RbIps
         "erchef.service.#{cdomain}",
         's3.service',
         "s3.service.#{cdomain}",
+        # redborder-satellite connects to the hub through nginx (wss://redborder-hub.<cdomain>/ws)
+        "redborder-hub.#{cdomain}",
+        "redborder-hub.service.#{cdomain}",
       ]
 
       other_services = ['data', 'rbookshelf.s3'].map { |s| "#{s}.#{cdomain}" } # On deprecation.
