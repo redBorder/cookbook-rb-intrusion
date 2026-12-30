@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.6
+
+  - Miguel Negrón
+    - [cf40aa7] Merge pull request #73 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [a07e9a7] Update the pinned actions to their Node 24 versions
+
 ## 4.2.5
 
   - Miguel Negrón
