@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.7
+
+  - Miguel Negrón
+    - [3eeca2e] Merge pull request #74 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [0379c35] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 4.2.6
 
   - Miguel Negrón
