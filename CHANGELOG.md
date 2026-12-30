@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.5
+
+  - Miguel Negrón
+    - [d596541] Merge pull request #69 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [fa3f389] Pin the CI tools and restrict the workflow token
+
 ## 4.2.4
 
   - Miguel Negrón
