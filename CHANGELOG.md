@@ -1,6 +1,13 @@
 cookbook-rb-intrusion CHANGELOG
 ===============
 
+## 4.2.4
+
+  - Miguel Negrón
+    - [4a390e4] Merge pull request #68 from redBorder/bugfix/#27960_sudoers_monitor
+  - manegron
+    - [61cb19f] Remove the sudoers entries of rb-monitor and the duplicated copy
+
 ## 4.2.3
 
   - Miguel Negrón
