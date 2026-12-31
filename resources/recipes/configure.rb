@@ -44,6 +44,15 @@ rb_selinux_config 'Configure Selinux' do
   end
 end
 
+# The default public zone of the OS allows cockpit, which is not installed (permanent, and
+# runtime so that it applies without a reload)
+{ 'remove_cockpit_from_firewall_permanent' => '--permanent ', 'remove_cockpit_from_firewall' => '' }.each do |name, permanent|
+  execute name do
+    command "firewall-cmd #{permanent}--zone=public --remove-service=cockpit"
+    only_if "firewall-cmd #{permanent}--zone=public --query-service=cockpit"
+  end
+end
+
 node.normal['redborder']['chef_client_interval'] = 300
 
 directory '/etc/snortpcaps' do
